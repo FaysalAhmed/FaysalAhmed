@@ -25,7 +25,7 @@ Senior software engineering and IT leader with 13+ years of experience deliverin
 
 ## Education and Certifications
 
-- M.Sc. in Software Engineering, Daffodil International University, defense candidate 2026
+
 - B.Sc. in Computer Science and Engineering, Patuakhali Science and Technology University
 - Certifications in technical product management, software architecture, and management foundations
 
